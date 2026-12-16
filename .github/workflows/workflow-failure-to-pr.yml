@@ -26,6 +26,8 @@ on:
       - "Run Import Tests"
       - "Secret Leaks"
       - "Upload PR Documentation"
+      - "Self-hosted runner tests (push to \\"
+      - ")"
     types: [completed]
 
 permissions:
